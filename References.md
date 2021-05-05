@@ -3,6 +3,8 @@
 
 # Specific Patterns/Architecture
 ## Onion/Layered Architecture
+### Clean Architecture/Uncategorized
+- [Clean Architecture with .NET Core: Getting Started](https://jasontaylor.dev/clean-architecture-getting-started/)
 ### Repository
 - [Repository Pattern in ASP.NET Core – Ultimate Guide](https://codewithmukesh.com/blog/repository-pattern-in-aspnet-core/)
 ### Specification
